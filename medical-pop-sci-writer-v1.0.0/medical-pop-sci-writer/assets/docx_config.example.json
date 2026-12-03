@@ -1,0 +1,31 @@
+{
+  "_comment": "运行配置样例。复制为 docx_config.json 后按需修改；author/affiliation 默认值均为字面占位符，运行时应询问用户是否覆盖。",
+  "author": "XXX",
+  "affiliation": "YYY",
+  "word_count_scope": "body",
+  "target_words": 1500,
+  "min_words": 1300,
+  "max_words": 2000,
+  "fonts": {
+    "east_asia_body": "宋体",
+    "east_asia_title": "黑体",
+    "latin": "Times New Roman",
+    "body_size_pt": 12,
+    "title_size_pt": 16,
+    "caption_size_pt": 10.5
+  },
+  "page": {
+    "width_mm": 210,
+    "height_mm": 297,
+    "top_mm": 25,
+    "bottom_mm": 25,
+    "left_mm": 20,
+    "right_mm": 20,
+    "line_spacing": 1.5
+  },
+  "first_line_chars": 200,
+  "image_width_inches": 5.5,
+  "table_style": "Table Grid",
+  "output_dir": "C:/Users/liziwei/WorkBuddy/2026-12-03-11-07-57",
+  "default_filename_suffix": "-医药科普.docx"
+}
