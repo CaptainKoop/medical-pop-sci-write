@@ -69,7 +69,7 @@ cp -R medical-pop-sci-writer/ ~/.agents/skills/medical-pop-sci-writer/
 
 示例提问：
 
-> 用医药科普写一篇关于肥胖患者使用二甲双胍注意事项的科普文章，要求宋体小四、Times New Roman，输出 Word 到工作目录。
+> 用医药科普写一篇关于肥胖患者使用二甲双胍注意事项的科普文章。
 
 ---
 
